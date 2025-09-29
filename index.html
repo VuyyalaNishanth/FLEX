@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOTO FLEX - Rehab & Wellness Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html {
+          scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>BRISTLE TECH</h1>
+                        <p>REHAB & WELLNESS CENTER</p>
+                    </div>
+                </div>
+                
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <a href="#appointment" class="book-btn">Book Appointment</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span class="sr-only">Open mobile menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Healing Through <br>
+                        <span class="highlight">Natural Care</span>
+                    </h1>
+                    <p class="hero-description">
+                        At BRISTLE TECH REHAB & WELLNESS CENTER, we provide comprehensive rehabilitation services in our state-of-the-art facility with a focus on natural healing, personalized care, and helping you regain your strength and independence.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Book Consultation</button>
+                        <button class="btn-secondary">Learn More</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Professional Doctor">
+                    <div class="availability-badge">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <span class="badge-title">24/7</span>
+                            <span class="badge-subtitle">Care Available</span>
+                        </div>
+                    </div>
+                    <div class="expert-badge">
+                        <i class="fas fa-user-md"></i>
+                        <div>
+                            <span class="badge-title">Expert</span>
+                            <span class="badge-subtitle">Indian Doctors</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="2000">2000+</h3>
+                        <p class="stat-label">Patients Recovered</p>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="15">15+</h3>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="95">95%</h3>
+                        <p class="stat-label">Success Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="font-size:3.5rem;font-weight:800;text-align:center;letter-spacing:-2px;">
+                    About <span style="color:#ff9800;">BRISTLE TECH</span>
+                </h2>
+                <p class="section-subtitle" style="font-size:1rem;text-align:center;margin:2rem auto 0;max-width:1100px;">
+                    Founded with a vision to provide holistic rehabilitation and wellness services for the Indian community, BRISTLE TECH REHAB & WELLNESS CENTER combines modern medical practices with traditional healing wisdom and compassionate care to help patients reclaim their lives and achieve optimal wellness.
+                </p>
+            </div>
+            <div class="story-content" style="margin-top:3rem;">
+                <div class="story-text">
+                    <h2 class="story-title">Our Story</h2>
+                    <div class="story-paragraphs">
+                        <p>
+                            BRISTLE TECH REHAB & WELLNESS CENTER was established in 2008 with a simple yet powerful mission: to provide world-class rehabilitation and wellness services that honor both the science of healing and the art of caring, specifically catering to the Indian community.
+                        </p>
+                        <p>
+                            Our name "BRISTLE TECH" reflects our philosophy of movement, flexibility, and adaptability - essential qualities in the journey of rehabilitation and recovery. We understand the unique cultural and healthcare needs of Indian families, integrating traditional healing wisdom with modern medical practices.
+                        </p>
+                        <p>
+                            Over the years, we've helped thousands of Indian elderly patients and families overcome challenges ranging from age-related mobility issues to post-surgical recovery, diabetes complications, and stroke rehabilitation - all while respecting cultural values and family dynamics.
+                        </p>
+                    </div>
+                </div>
+                <div class="story-image">
+                    <img src="https://images.pexels.com/photos/5327921/pexels-photo-5327921.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Doctor">
+                </div>
+            </div>
+            <div class="mission-content" style="margin-top:3rem;">
+                <div class="mission-image">
+                    <img src="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Elderly Patient Care">
+                </div>
+                <div class="mission-text" style="background:#fff;border-radius:2rem;box-shadow:0 8px 32px 0 rgba(31,38,135,0.10);padding:2.5rem 2.5rem 2.5rem 2.5rem;margin-left:-3rem;">
+                    <h2 class="mission-title" style="color:#ff9800;font-size:2.5rem;font-weight:700;">Our Mission</h2>
+                    <p style="font-size:1.25rem;color:#2C3E50;">
+                        To provide exceptional rehabilitation services that empower Indian elderly and patients to achieve their highest level of function and independence, while promoting overall wellness, respecting cultural values, and enhancing quality of life for the entire family.
+                    </p>
+                </div>
+            </div>
+            <div class="vision-content" style="margin-top:3rem;">
+                <div class="vision-text" style="background:#fff;border-radius:2rem;box-shadow:0 8px 32px 0 rgba(31,38,135,0.10);padding:2.5rem 2.5rem 2.5rem 2.5rem;margin-right:-3rem;">
+                    <h2 class="vision-title" style="color:#f59e0b;font-size:2.5rem;font-weight:700;">Our Vision</h2>
+                    <p style="font-size:1.25rem;color:#2C3E50;">
+                        To be the leading rehabilitation center in India, recognized for excellence in culturally-sensitive patient care, innovative treatment approaches that blend traditional and modern medicine, and positive outcomes that transform lives while honoring Indian values.
+                    </p>
+                </div>
+                <div class="vision-image">
+                    <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Elderly Patient">
+                </div>
+            </div>
+            <div class="features-grid" style="margin-top:3rem;">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:linear-gradient(135deg,#ff9800,#ffa726);"><i class="fas fa-bullseye"></i></div>
+                    <h3>Personalized Care</h3>
+                    <p>Tailored treatment plans designed specifically for each patient's unique cultural and medical needs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:linear-gradient(135deg,#ff9800,#ffa726);"><i class="fas fa-users-cog"></i></div>
+                    <h3>Expert Indian Team</h3>
+                    <p>Experienced Indian rehabilitation specialists, physiotherapists, and healthcare professionals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:linear-gradient(135deg,#ff9800,#ffa726);"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Traditional & Modern</h3>
+                    <p>Latest rehabilitation techniques combined with traditional Indian healing approaches like Ayurveda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:linear-gradient(135deg,#ff9800,#ffa726);"><i class="fas fa-check-circle"></i></div>
+                    <h3>Proven Results</h3>
+                    <p>Track record of successful patient outcomes and improved quality of life for Indian families.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="highlight-green">Services</span></h2>
+                <p class="section-subtitle">
+                    Comprehensive rehabilitation services designed to help you recover, rebuild, and thrive. Our evidence-based treatments are tailored to your unique needs and goals.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Physical Therapy</h3>
+                    <p>Comprehensive rehabilitation programs to restore movement, strength, and function.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Movement Assessment</li>
+                        <li><i class="fas fa-check"></i> Strength Training</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Neurological Rehabilitation</h3>
+                    <p>Specialized care for stroke, spinal cord injuries, and neurological conditions.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Cognitive Therapy</li>
+                        <li><i class="fas fa-check"></i> Motor Skills</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Cardiac Rehabilitation</h3>
+                    <p>Heart-healthy programs to improve cardiovascular function and overall wellness.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Exercise Programs</li>
+                        <li><i class="fas fa-check"></i> Lifestyle Counseling</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Sports Rehabilitation</h3>
+                    <p>Athletic injury recovery and performance enhancement programs.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Injury Recovery</li>
+                        <li><i class="fas fa-check"></i> Performance Training</li>
+                        <li><i class="fas fa-check"></i> Biomechanics</li>
+                        <li><i class="fas fa-check"></i> Return to Sport</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Occupational Therapy</h3>
+                    <p>Helping patients regain independence in daily activities and work tasks.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Daily Living Skills</li>
+                        <li><i class="fas fa-check"></i> Work Conditioning</li>
+                        <li><i class="fas fa-check"></i> Adaptive Equipment</li>
+                        <li><i class="fas fa-check"></i> Home Safety</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Aquatic Therapy</h3>
+                    <p>Water-based rehabilitation programs for gentle, effective healing.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Low Impact Exercise</li>
+                        <li><i class="fas fa-check"></i> Buoyancy Therapy</li>
+                        <li><i class="fas fa-check"></i> Resistance Training</li>
+                        <li><i class="fas fa-check"></i> Pain Relief</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- <div class="services-image-cards" style="display: flex; gap: 2rem; margin-top: 3rem; flex-wrap: wrap;">
+                <div class="service-image-card" style="background: #fff; border-radius: 2rem; box-shadow: 0 8px 32px 0 rgba(31,38,135,0.10); overflow: hidden; width: 32%; min-width: 320px;">
+                    <img src="https://images.pexels.com/photos/3964345/pexels-photo-3964345.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Physical Therapy Room" style="width: 100%; height: 260px; object-fit: cover;">
+                    <div style="padding: 2rem;">
+                        <h3 style="font-size: 2rem; font-weight: 700; color: #22313F;">Physical Therapy</h3>
+                        <p style="font-size: 1.25rem; color: #556;">Modern rehabilitation equipment</p>
+                    </div>
+                </div>
+                <div class="service-image-card" style="background: #fff; border-radius: 2rem; box-shadow: 0 8px 32px 0 rgba(31,38,135,0.10); overflow: hidden; width: 32%; min-width: 320px;">
+                    <img src="https://images.pexels.com/photos/7176026/pexels-photo-7176026.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Therapy Sessions" style="width: 100%; height: 260px; object-fit: cover;">
+                    <div style="padding: 2rem;">
+                        <h3 style="font-size: 2rem; font-weight: 700; color: #22313F;">Therapy Sessions</h3>
+                        <p style="font-size: 1.25rem; color: #556;">One-on-one care</p>
+                    </div>
+                </div>
+                <div class="service-image-card" style="background: #fff; border-radius: 2rem; box-shadow: 0 8px 32px 0 rgba(31,38,135,0.10); overflow: hidden; width: 32%; min-width: 320px;">
+                    <img src="https://images.pexels.com/photos/5905709/pexels-photo-5905709.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Advanced Equipment" style="width: 100%; height: 260px; object-fit: cover;">
+                    <div style="padding: 2rem;">
+                        <h3 style="font-size: 2rem; font-weight: 700; color: #22313F;">Advanced Equipment</h3>
+                        <p style="font-size: 1.25rem; color: #556;">State-of-the-art tools</p>
+                    </div>
+                </div>
+            </div> -->
+            <section class="services-row">
+  <div class="services-container">
+    
+    <!-- Card 1 -->
+    <div class="service-card">
+      <img src="https://images.pexels.com/photos/3964345/pexels-photo-3964345.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Physical Therapy">
+      <div class="service-content">
+        <h3>Physical Therapy</h3>
+        <p>Modern rehabilitation equipment</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="service-card">
+      <img src="https://images.pexels.com/photos/7176026/pexels-photo-7176026.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Therapy Sessions">
+      <div class="service-content">
+        <h3>Therapy Sessions</h3>
+        <p>One-on-one care</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="service-card">
+      <img src="https://images.pexels.com/photos/5905709/pexels-photo-5905709.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Advanced Equipment">
+      <div class="service-content">
+        <h3>Advanced Equipment</h3>
+        <p>State-of-the-art tools</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="doctors" id="doctors">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Meet Our Expert Team</h2>
+          <p class="section-subtitle">
+            Our team of highly qualified healthcare professionals brings together decades of experience and cutting-edge expertise to provide you with the best possible care.
+          </p>
+        </div>
+        <div class="doctors-cards-row">
+          <div class="doctor-card">
+            <img class="doctor-img" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Dr. Rajesh Sharma">
+            <!-- <div class="doctor-expert-badge">Expert</div> -->
+            <h3 class="doctor-name">Dr. Rajesh Sharma</h3>
+            <div class="doctor-role">Chief Physical Therapist</div>
+            <div class="doctor-rating">
+              <span class="star">★</span> 4.9 <span class="reviews">(156 reviews)</span>
+            </div>
+            <div class="doctor-specialties-title">Specialties:</div>
+            <div class="doctor-specialties">
+              <span>Orthopedic Rehabilitation</span>
+              <span>Sports Medicine</span>
+              <span>Manual Therapy</span>
+            </div>
+            <div class="doctor-info">
+              <div><span class="doctor-icon">📅</span> 12 years experience</div>
+              <div><span class="doctor-icon">📍</span> DPT, AIIMS New Delhi</div>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <img class="doctor-img" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dr. Priya Mehta">
+            <!-- <div class="doctor-expert-badge">Expert</div> -->
+            <h3 class="doctor-name">Dr. Priya Mehta</h3>
+            <div class="doctor-role">Neurological Rehabilitation Specialist</div>
+            <div class="doctor-rating">
+              <span class="star">★</span> 4.8 <span class="reviews">(203 reviews)</span>
+            </div>
+            <div class="doctor-specialties-title">Specialties:</div>
+            <div class="doctor-specialties">
+              <span>Stroke Recovery</span>
+              <span>Spinal Cord Injuries</span>
+              <span>Traumatic Brain Injury</span>
+            </div>
+            <div class="doctor-info">
+              <div><span class="doctor-icon">📅</span> 15 years experience</div>
+              <div><span class="doctor-icon">📍</span> MD Neurology, Manipal University</div>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <img class="doctor-img" src="https://randomuser.me/api/portraits/men/85.jpg" alt="Dr. Arun Kumar">
+            <!-- <div class="doctor-expert-badge">Expert</div> -->
+            <h3 class="doctor-name">Dr. Arun Kumar</h3>
+            <div class="doctor-role">Occupational Therapist</div>
+            <div class="doctor-rating">
+              <span class="star">★</span> 4.9 <span class="reviews">(127 reviews)</span>
+            </div>
+            <div class="doctor-specialties-title">Specialties:</div>
+            <div class="doctor-specialties">
+              <span>Hand Therapy</span>
+              <span>Cognitive Rehabilitation</span>
+              <span>Geriatric Care</span>
+            </div>
+            <div class="doctor-info">
+              <div><span class="doctor-icon">📅</span> 10 years experience</div>
+              <div><span class="doctor-icon">📍</span> MS OT, Christian Medical College</div>
+            </div>
+          </div>
+        </div>
+        <!-- Team Excellence Stats Section Below Cards -->
+        <div class="team-excellence-card">
+          <div class="team-excellence-title">Our Team Excellence</div>
+          <div class="team-excellence-stats">
+            <div class="team-stat">
+              <div class="team-stat-number" style="color:#2563eb;">25+</div>
+              <div class="team-stat-label">Healthcare Professionals</div>
+            </div>
+            <div class="team-stat">
+              <div class="team-stat-number" style="color:#4f46e5;">150+</div>
+              <div class="team-stat-label">Years Combined Experience</div>
+            </div>
+            <div class="team-stat">
+              <div class="team-stat-number" style="color:#a21caf;">95%</div>
+              <div class="team-stat-label">Patient Satisfaction</div>
+            </div>
+            <div class="team-stat">
+              <div class="team-stat-number" style="color:#e11d48;">24/7</div>
+              <div class="team-stat-label">Emergency Support</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our <span class="highlight-orange">Patients Say</span></h2>
+                <p class="section-subtitle">
+                    Hear from those who have experienced the transformative power of our rehabilitation and wellness services.
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="testimonial-avatar" src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kamala Devi">
+                  <div>
+                    <div class="testimonial-name">Kamala Devi</div>
+                    <div class="testimonial-role">Post-Stroke Recovery</div>
+                  </div>
+                </div>
+                <div class="testimonial-stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <div class="testimonial-text">
+                  "BRISTLE TECH REHAB & WELLNESS CENTER ke team ne mere stroke ke baad mujhe wapas independent banana me madad ki. Unka neurological..."
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="testimonial-avatar" src="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Rajesh Kumar">
+                  <div>
+                    <div class="testimonial-name">Rajesh Kumar</div>
+                    <div class="testimonial-role">Arthritis Management</div>
+                  </div>
+                </div>
+                <div class="testimonial-stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <div class="testimonial-text">
+                  "At 65, I thought my joint pain would never improve. Dr. Sharma and the team at MOTO FLEX gave me hope and mobility back. The traditional..."
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="testimonial-avatar" src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sunita Sharma">
+                  <div>
+                    <div class="testimonial-name">Sunita Sharma</div>
+                    <div class="testimonial-role">Diabetes-Related Complications</div>
+                  </div>
+                </div>
+                <div class="testimonial-stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <div class="testimonial-text">
+                  "The diabetic foot care and rehabilitation program saved my mobility. The doctors here understand Indian lifestyle and dietary habits, making the..."
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="testimonial-avatar" src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mohan Lal">
+                  <div>
+                    <div class="testimonial-name">Mohan Lal</div>
+                    <div class="testimonial-role">Cardiac Rehabilitation</div>
+                  </div>
+                </div>
+                <div class="testimonial-stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <div class="testimonial-text">
+                  "Heart surgery ke baad main bahut dara hua tha. MOTO FLEX ke cardiac rehab team ne har step me mera saath diya. Ab main pehle se zyada healthy..."
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="testimonial-avatar" src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lakshmi Nair">
+                  <div>
+                    <div class="testimonial-name">Lakshmi Nair</div>
+                    <div class="testimonial-role">Hip Replacement Recovery</div>
+                  </div>
+                </div>
+                <div class="testimonial-stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <div class="testimonial-text">
+                  "After my hip replacement surgery, I was worried about walking again. The physiotherapy team at BRISTLE TECH made my recovery smooth and..."
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="testimonial-avatar" src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Harish Patel">
+                  <div>
+                    <div class="testimonial-name">Harish Patel</div>
+                    <div class="testimonial-role">Spinal Cord Injury Recovery</div>
+                  </div>
+                </div>
+                <div class="testimonial-stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <div class="testimonial-text">
+                  "The comprehensive spinal rehabilitation program helped me regain partial mobility. The staff treats you like family and understands the cultural need..."
+                </div>
+              </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="gallery-header">
+          <h2 class="gallery-title">
+            Our <span class="gallery-gradient">Gallery</span>
+          </h2>
+          <p class="gallery-subtitle">
+            Take a virtual tour of our state-of-the-art facilities, advanced equipment, and see our<br>
+            dedicated team in action.
+          </p>
+        </div>
+        <div class="gallery-filters">
+          <button class="gallery-filter active" data-filter="all">All</button>
+          <button class="gallery-filter" data-filter="facilities">Facilities</button>
+          <button class="gallery-filter" data-filter="equipment">Equipment</button>
+          <button class="gallery-filter" data-filter="therapy">Therapy Sessions</button>
+          <button class="gallery-filter" data-filter="team">Our Team</button>
+        </div>
+        <div class="gallery-grid">
+          <!-- Facilities Cards -->
+          <div class="gallery-card" data-category="facilities">
+            <img src="https://images.pexels.com/photos/3964345/pexels-photo-3964345.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern Rehabilitation Center">
+            <div class="gallery-card-caption">
+              <h3>Modern Rehabilitation Center</h3>
+              <p>State-of-the-art rehabilitation facility with spacious therapy areas</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="facilities">
+            <img src="https://images.pexels.com/photos/5905709/pexels-photo-5905709.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Medical Consultation Room">
+            <div class="gallery-card-caption">
+              <h3>Medical Consultation Room</h3>
+              <p>Comfortable consultation spaces for patient assessment and planning</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="facilities">
+            <img src="https://images.pexels.com/photos/7176026/pexels-photo-7176026.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hospital Medical Facility">
+            <div class="gallery-card-caption">
+              <h3>Hospital Medical Facility</h3>
+              <p>Modern hospital environment with comprehensive medical care</p>
+            </div>
+          </div>
+
+          <!-- Equipment Cards -->
+          <div class="gallery-card" data-category="equipment" style="display:none;">
+            <img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Therapy Equipment">
+            <div class="gallery-card-caption">
+              <h3>Therapy Equipment</h3>
+              <p>Latest therapy equipment for advanced rehabilitation</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="equipment" style="display:none;">
+            <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Exercise Machines">
+            <div class="gallery-card-caption">
+              <h3>Exercise Machines</h3>
+              <p>Modern machines for strength and mobility training</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="equipment" style="display:none;">
+            <img src="https://images.pexels.com/photos/5327921/pexels-photo-5327921.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hydrotherapy Pool">
+            <div class="gallery-card-caption">
+              <h3>Hydrotherapy Pool</h3>
+              <p>Specialized pool for aquatic therapy sessions</p>
+            </div>
+          </div>
+
+          <!-- Therapy Sessions Cards -->
+          <div class="gallery-card" data-category="therapy" style="display:none;">
+            <img src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Group Therapy">
+            <div class="gallery-card-caption">
+              <h3>Group Therapy</h3>
+              <p>Supportive group sessions for holistic recovery</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="therapy" style="display:none;">
+            <img src="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=800" alt="One-on-One Therapy">
+            <div class="gallery-card-caption">
+              <h3>One-on-One Therapy</h3>
+              <p>Personalized care with dedicated therapists</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="therapy" style="display:none;">
+            <img src="https://images.pexels.com/photos/5452201/pexels-photo-5452201.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Family Counseling">
+            <div class="gallery-card-caption">
+              <h3>Family Counseling</h3>
+              <p>Guidance and support for families during recovery</p>
+            </div>
+          </div>
+
+          <!-- Our Team Cards -->
+          <div class="gallery-card" data-category="team" style="display:none;">
+            <img src="https://images.pexels.com/photos/1707613/pexels-photo-1707613.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Our Doctors">
+            <div class="gallery-card-caption">
+              <h3>Our Doctors</h3>
+              <p>Meet our team of experienced rehabilitation specialists</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="team" style="display:none;">
+            <img src="https://images.pexels.com/photos/5452201/pexels-photo-5452201.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Therapists at Work">
+            <div class="gallery-card-caption">
+              <h3>Therapists at Work</h3>
+              <p>Dedicated therapists providing personalized care</p>
+            </div>
+          </div>
+          <div class="gallery-card" data-category="team" style="display:none;">
+            <img src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Support Staff">
+            <div class="gallery-card-caption">
+              <h3>Support Staff</h3>
+              <p>Friendly staff ensuring a smooth patient experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-header">
+          <h2 class="contact-title">
+            Get In <span class="contact-gradient">Touch</span>
+          </h2>
+          <p class="contact-subtitle">
+            Ready to start your journey to recovery? Contact us today to schedule a consultation<br>
+            or learn more about our rehabilitation services.
+          </p>
+        </div>
+        <div class="contact-content">
+          <form class="contact-form">
+            <h3>Send Us a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Your first name" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Your last name" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+            </div>
+            <div class="form-group">
+              <label for="service">Service of Interest</label>
+              <select id="service" name="service">
+                <option>Please select a service</option>
+                <option>Physical Therapy</option>
+                <option>Occupational Therapy</option>
+                <option>Speech Therapy</option>
+                <option>Cardiac Rehabilitation</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="4" placeholder="Please describe your condition or questions" required></textarea>
+            </div>
+            <button type="submit" class="contact-btn">Send Message</button>
+          </form>
+          <div class="contact-info-cards">
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="contact-info-title">Phone</div>
+                <div>(555) 123-4567</div>
+                <div class="contact-info-secondary">Emergency: (555) 123-4568</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-info-title">Email</div>
+                <div>info@motoflex.com</div>
+                <div class="contact-info-secondary">appointments@motoflex.com</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div class="contact-info-title">Address</div>
+                <div>123 Wellness Drive</div>
+                <div class="contact-info-secondary">San Francisco, CA 94102</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <div class="contact-info-title">Hours</div>
+                <div>Mon-Fri: 7:00 AM - 8:00 PM</div>
+                <div>Sat-Sun: 8:00 AM - 5:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Book Appointment Section (under Contact) -->
+<!-- Book Appointment Section (under Contact) -->
+<!-- Appointment Section -->
+<section id="appointment" class="appointment">
+  <div class="container">
+    <h2 class="section-title">Book Appointment</h2>
+    <form id="appointmentForm" class="appointment-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="tel" id="phone" placeholder="Your Phone Number" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="date" id="date" required>
+      <textarea id="message" placeholder="Your Message (optional)"></textarea>
+      <button type="submit" class="book-btn">Submit</button>
+    </form>
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="logo-text">
+                            <h3>BRISTLE TECH</h3>
+                            <p>REHAB & WELLNESS CENTER</p>
+                        </div>
+                    </div>  
+                    <p>Healing Through Natural Care</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                        <p><i class="fas fa-envelope"></i> info@motoflex.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Mumbai, India</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 BRISTLE TECH Rehab & Wellness Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+document.querySelectorAll('.gallery-filter').forEach(btn => {
+  btn.addEventListener('click', function() {
+    // Remove active from all buttons
+    document.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active'));
+    this.classList.add('active');
+    const filter = this.getAttribute('data-filter');
+    document.querySelectorAll('.gallery-card').forEach(card => {
+      if (filter === 'all' || card.getAttribute('data-category') === filter) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+
+  <script>
+    // Redirect to login if not logged in
+    if(localStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+<!-- Navbar -->
+  <header>
+    <nav>
+      <!-- <h1 class="logo">MOTO FLEX</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li> -->
+        <!-- <li><a href="#" id="logoutBtn">Logout</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <!-- <script>
+  // Logout functionality
+  document.getElementById("logoutBtn").addEventListener("click", function() {
+    localStorage.removeItem("loggedIn");
+    window.location.href = "login.html";
+  });
+</script> -->
+<script>
+  document.getElementById("appointmentForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    // Get values
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let email = document.getElementById("email").value;
+    let date = document.getElementById("date").value;
+    let message = document.getElementById("message").value;
+
+    // WhatsApp Number (include country code, without +)
+    let whatsappNumber = "919550150328"; // change this to your number
+
+    // Create message
+    let text = `*New Appointment Request*%0A
+👤 Name: ${name}%0A
+📞 Phone: ${phone}%0A
+✉️ Email: ${email}%0A
+📅 Date: ${date}%0A
+📝 Message: ${message}`;
+
+    // Open WhatsApp
+    let url = `https://wa.me/${whatsappNumber}?text=${text}`;
+    window.open(url, "_blank");
+  });
+</script>
+
+
+
+
+</body>
+</html>
